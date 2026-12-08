@@ -1,6 +1,6 @@
 # Hi, I’m Mohamad 👋
 
-**Software Engineer · M1 MIAGE (Innovative Information Systems) at Université Toulouse Capitole**
+**Software Engineer · M2 MIAGE (Innovative Information Systems) at Université Toulouse Capitole**
 
 I came to France from Lebanon after two years of building enterprise software. I’m interested in AI, data systems and software engineering.
 
