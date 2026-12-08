@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 6" width="800" height="6">
+<style>.m{animation:s 3s ease-in-out infinite alternate}@keyframes s{to{transform:translateX(650px)}}</style>
+<rect y="2" width="800" height="2" fill="#8888" /><rect class="m" width="150" height="6" rx="3" fill="#2c7da0"/>
+</svg>

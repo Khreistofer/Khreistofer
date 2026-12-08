@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" width="800" height="180">
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#fff;text-anchor:middle}
+.a{animation:up 1s ease both}.b{animation:up 1s .6s ease both}
+@keyframes up{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}</style>
+<defs><linearGradient id="g"><stop stop-color="#0f2027"/><stop offset="1" stop-color="#2c7da0"/></linearGradient></defs>
+<rect width="800" height="180" rx="16" fill="url(#g)"/>
+<text class="a" x="400" y="85" font-size="42" font-weight="bold">Hi, I’m Mohamad</text>
+<text class="b" x="400" y="125" font-size="20">Software Engineer · AI · Data Systems</text>
+</svg>
